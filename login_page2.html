@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            body{
+                margin:0;
+                background-image: url("images/wallpapersden.com_k-desert-aesthetic-cool_3840x2160.jpg");
+                background-size: cover;
+                background-position: center;
+                height: 100vh;
+                position: relative;
+            }
+            .box{
+                width: 400px;
+                height: 450px;
+                background-color: rgb(186, 186, 186);
+                border-radius: 8px;
+                position: absolute;
+                top: 50%;
+                left: 50%;
+                transform: translate(-50%, -50%);
+                opacity: 0.5;
+                box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.5);
+            }
+            .box{
+                position: relative;
+            }
+            .username{
+                padding-left: 10px;
+                position: absolute;
+                top:25%;
+                left:37%;
+                width:300px;
+                height:35px;
+                border-radius: 20px;
+                border: none;
+                background-color: rgb(207, 207, 207);
+                color:white;
+                opacity: 0.8;
+            }
+            .password{
+                position: absolute;
+                padding-left: 10px;
+                top:35%;
+                left:37%;
+                width:300px;
+                height:35px;
+                border-radius: 20px;
+                border: none;
+                background-color: rgb(207, 207, 207);
+                color:white;
+                opacity: 0.8;
+            }
+            .sign-in{
+                position: absolute;
+                top: 45%;
+                left: 37%;
+                width: 310px;
+                height: 35px;
+                border-radius: 20px;
+                border: none;
+                background-color: rgb(32, 136, 255);
+                color: white;
+                font-family: Arial;
+            }
+            .sign-in:hover{
+                background-color: rgb(0, 106, 255);
+            }
+            .checkbox{
+                position: absolute;
+                top: 55%;
+                left:37%;
+            }
+            .remember{
+                position: absolute;
+                top: 55%;
+                left:37%;
+                margin-left: 20px;
+                color:white;
+                font-family: Arial;
+                font-size: 14px;
+            }
+            .forget-password{
+                position: absolute;
+                top: 55%;
+                left: 52%;
+                color:white;
+                font-family: Arial;
+                font-size: 14px;
+            }
+            .or-sign-with{
+                position: absolute;
+                top: 60%;
+                left: 45%;
+                color:white;
+                font-family: Arial;
+                font-size: 14px;
+            }
+            .continue-with-google{
+                position: absolute;
+                top: 67%;
+                left: 37%;
+                width: 310px;
+                height: 35px;
+                border-radius: 20px;
+                border: none;
+                background-color: rgb(255, 255, 255);
+                font-family: Arial;
+                color: black;
+                margin-bottom: 0;
+            }
+            .continue-with-Facebook{
+                position: absolute;
+                top: 73%;
+                margin-top: 0;
+                left: 37%;
+                width: 310px;
+                height: 35px;
+                border-radius: 20px;
+                border: none;
+                background-color: rgb(255, 255, 255);
+                font-family: Arial;
+                color: black;
+                margin-bottom: 0;
+            }
+            .acc{
+                position: absolute;
+                top: 77%;
+                left: 42%;
+                color:rgb(118, 118, 118);
+                font-family: Arial;
+                font-size: 14px;
+            }
+            .link{
+                color: blue;
+                text-decoration: none;
+            }
+            .link:hover{
+                text-decoration: underline;
+            }
+        </style>
+    </head>
+    <body>
+        <div class = image></div>
+        <div class = box>
+        </div>
+        <input class = username type="text" placeholder="username">
+        <input class = password type="password" placeholder="password">
+        <button class = "sign-in">Sign in</button>
+        <input class = "checkbox" type="checkbox">
+        <label class = "remember">Remember me</label>
+        <a class = "forget-password" href="#">Forget password?</a>
+        <p class="or-sign-with">-Or sign in With-</p>
+        <button class = "continue-with-google">Continue With Google</button>
+        <button class = "continue-with-Facebook">Continue With Facebook</button>
+        <p class = acc>Don't have an account? <a class = link href="#">Sign up</a></p>
+    </body>
+</html>

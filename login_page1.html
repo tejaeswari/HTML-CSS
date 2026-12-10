@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            body{
+                margin:0;
+            }
+            .image{
+                background-image: url("images/pleasant-landscape-mountain-4k-72-1366x768.jpg");
+                background-size: cover;
+                background-position: center;
+                height: 100vh;
+            }
+            .username{
+                padding-left: 10px;
+                position: absolute;
+                top:25%;
+                left:40%;
+                width:300px;
+                height:35px;
+                border-radius: 20px;
+                border: none;
+                background-color: rgb(207, 207, 207);
+                color:white;
+                opacity: 0.8;
+            }
+            .password{
+                position: absolute;
+                padding-left: 10px;
+                top:35%;
+                left:40%;
+                width:300px;
+                height:35px;
+                border-radius: 20px;
+                border: none;
+                background-color: rgb(207, 207, 207);
+                color:white;
+                opacity: 0.8;
+            }
+            .sign-in{
+                position: absolute;
+                top: 45%;
+                left: 40%;
+                width: 310px;
+                height: 35px;
+                border-radius: 20px;
+                border: none;
+                background-color: rgb(255, 152, 129);
+                color: white;
+                font-family: Arial;
+            }
+            .sign-in:hover{
+                background-color: rgb(255, 106, 79);
+            }
+            .checkbox{
+                position: absolute;
+                top: 55%;
+                left:40%;
+            }
+            .remember{
+                position: absolute;
+                top: 55%;
+                left:40%;
+                margin-left: 20px;
+                color:white;
+                font-family: Arial;
+                font-size: 14px;
+            }
+            .forget-password{
+                position: absolute;
+                top: 55%;
+                left: 55%;
+                margin: 0;
+                color: white;
+            }
+            .or-sign-with{
+                position: absolute;
+                top: 60%;
+                left: 48%;
+                font-family: Arial;
+                font-size: 14px;
+                color: rgb(215, 215, 215);
+            }
+            .facebook{
+                position: absolute;
+                top: 70%;
+                left: 40%;
+                width: 130px;
+                height: 35px;
+                border: none;
+                background-color: rgb(59, 89, 152);
+                color: white;  
+                font-family: Arial;
+                border-radius: 2px;
+                font-size: 14px;
+            }
+            .twitter{
+                position: absolute;
+                top: 70%;
+                left: 53%;
+                width: 130px;
+                height: 35px;
+                border: none;
+                background-color: rgb(29, 161, 242);
+                color: white;
+                font-family: Arial;
+                border-radius: 2px;
+                font-size: 14px;
+            }
+            .link{
+                color: white;
+                text-decoration: none;
+                font-family: Arial;
+                font-size: 14px;
+            }
+            .link:hover{
+                text-decoration: underline;
+            }
+            .title{
+                position: absolute;
+                top: 15%;
+                left: 45%;
+                font-family: Arial;
+                font-size: 24px;
+                color: white;
+            }
+        </style>
+    </head>
+    <body>
+                <div class = image></div>
+                <p class = title>Have an account?</p>
+                <input class = username type="text" placeholder="username">
+                <input class = password type="password" placeholder="password">
+                <button class = "sign-in">Sign in</button>
+                <div style="align-items: center;">
+                   <input class = checkbox type="checkbox" id="remember me" name="Remember me">
+                   <label class = remember for = remember me>Remember me</label> 
+                </div>
+                <p class = forget-password><a class = link href="#">Forget password</a></p>
+                <p class = or-sign-with>-Or Sign in With-</p>
+                <button class = facebook>Facebook</button>
+                <button class = twitter>Twitter</button>
+            </div>
+        </div>
+        
+    </body>
+</html>
